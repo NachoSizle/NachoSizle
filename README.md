@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal/boot-v3.svg?v=3" alt="Terminal de Nacho Martínez: whoami — Senior Frontend and Product Engineer, Madrid" width="100%">
+  <img src="assets/terminal/boot-v4.svg?v=4" alt="Terminal de Nacho Martínez: whoami — Senior Frontend and Product Engineer, Madrid" width="100%">
 </p>
 
 ```console
@@ -14,7 +14,7 @@ intención, profundidad y rendimiento real.
 > *I build end-to-end products with AI in the loop — frontend first, design-obsessed, performance-measured.*
 
 <p align="center">
-  <img src="assets/terminal/stack.svg" alt="Stack como procesos en ejecución: frontend, iOS, diseño 3D, agentes IA y herramientas" width="100%">
+  <img src="assets/terminal/stack-v4.svg?v=4" alt="Stack como procesos en ejecución: frontend, iOS, diseño 3D, agentes IA y herramientas" width="100%">
 </p>
 
 <details>
@@ -31,7 +31,7 @@ intención, profundidad y rendimiento real.
 </details>
 
 <p align="center">
-  <img src="assets/terminal/log.svg" alt="Trayectoria como git log: Pull&Bear, Ironhack, knowmad mood y formación" width="100%">
+  <img src="assets/terminal/log-v4.svg?v=4" alt="Trayectoria como git log: Pull&Bear, Ironhack, knowmad mood y formación" width="100%">
 </p>
 
 ```console
@@ -39,10 +39,10 @@ $ ls ./proyectos --live
 ```
 
 <p align="center">
-  <a href="https://capanexa.es"><img src="assets/terminal/card-capanexa.svg" alt="CapaNexa — impresión 3D por encargo" width="49%"></a>
-  <a href="https://pokedb-astro.vercel.app/"><img src="assets/terminal/card-pokedb.svg" alt="PokéDB — 151 Pokémon con modelos 3D" width="49%"></a>
-  <a href="https://loopuno.es"><img src="assets/terminal/card-loopuno.svg" alt="loopuno" width="49%"></a>
-  <a href="https://github.com/NachoSizle/Japan-2025-Trip"><img src="assets/terminal/card-japan.svg" alt="Japan 2025 Trip" width="49%"></a>
+  <a href="https://capanexa.es"><img src="assets/terminal/card-capanexa-v4.svg?v=4" alt="CapaNexa — impresión 3D por encargo" width="49%"></a>
+  <a href="https://pokedb-astro.vercel.app/"><img src="assets/terminal/card-pokedb-v4.svg?v=4" alt="PokéDB — 151 Pokémon con modelos 3D" width="49%"></a>
+  <a href="https://loopuno.es"><img src="assets/terminal/card-loopuno-v4.svg?v=4" alt="loopuno" width="49%"></a>
+  <a href="https://github.com/NachoSizle/Japan-2025-Trip"><img src="assets/terminal/card-japan-v4.svg?v=4" alt="Japan 2025 Trip" width="49%"></a>
 </p>
 
 | Proyecto | Qué es |
@@ -54,7 +54,7 @@ $ ls ./proyectos --live
 | 🎨 **[portfolio](https://github.com/NachoSizle/portfolio)** | Portfolio personal en Astro |
 
 <p align="center">
-  <img src="assets/terminal/workflow.svg" alt="Cómo trabajo: problema, diseño, build con IA, medir, iterar" width="100%">
+  <img src="assets/terminal/workflow-v4.svg?v=4" alt="Cómo trabajo: problema, diseño, build con IA, medir, iterar" width="100%">
 </p>
 
 - 🎨 **Diseño primero**: si parece una app generada por IA, no está terminado.
@@ -63,11 +63,39 @@ $ ls ./proyectos --live
 - 🤖 **IA como multiplicador**: agentes en todo el proceso, criterio humano al mando.
 
 <p align="center">
-  <img src="assets/terminal/contact.svg" alt="Contacto: capanexa.es, loopuno.es, Instagram y LinkedIn" width="100%">
+  <img src="assets/terminal/contact-v4.svg?v=4" alt="Contacto: capanexa.es, loopuno.es, Instagram y LinkedIn" width="100%">
 </p>
 
 - 🌐 [capanexa.es](https://capanexa.es) · [loopuno.es](https://loopuno.es)
 - 📸 Instagram: [@nachosizle](https://www.instagram.com/nachosizle/) · [@capanexa3d](https://www.instagram.com/capanexa3d/)
 - 💼 LinkedIn: [linkedin.com/in/nachommo](https://www.linkedin.com/in/nachommo)
+
+<details>
+<summary><code>$ man nacho</code> — página de manual</summary>
+
+```console
+NACHO(1)                    Manual de producto                    NACHO(1)
+
+NOMBRE
+    nacho — Senior Frontend & Product Engineer, Madrid
+
+SINOPSIS
+    nacho [--diseño] [--build] [--medir] [--iterar]
+
+DESCRIPCIÓN
+    Construye producto de inicio a fin con IA en todo el proceso.
+    Si parece plantilla, no compila.
+
+OPCIONES
+    --diseño   motion con intención, profundidad, anti-plantilla
+    --build    Vue · React · TypeScript · iOS · Three.js
+    --medir    rendimiento en producción, no promesas
+    --iterar   sin romper lo que ya funciona
+
+VÉASE TAMBIÉN
+    capanexa(1), pokedb(1), loopuno(1)
+```
+
+</details>
 
 <p align="center"><code>nacho@madrid:~$ exit 0</code></p>
