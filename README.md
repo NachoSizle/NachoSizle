@@ -1,15 +1,1 @@
-<p align="center">
-  <img src="assets/terminal/terminal-v6.svg?v=6" alt="Sesión única de terminal de Nacho Martínez: NACHOSIZLE, Senior Frontend and Product Engineer en Madrid — stack, trayectoria, proyectos, método, actividad y contacto" width="100%">
-</p>
-
-<p align="center">
-  <code>nacho@madrid:~$ open</code>
-  <a href="https://capanexa.es">capanexa.es</a> ·
-  <a href="https://pokedb-astro.vercel.app/">PokéDB</a> ·
-  <a href="https://loopuno.es">loopuno.es</a> ·
-  <a href="https://github.com/NachoSizle/Japan-2025-Trip">Japan-2025-Trip</a> ·
-  <a href="https://github.com/NachoSizle/portfolio">portfolio</a> ·
-  <a href="https://www.instagram.com/nachosizle/">@nachosizle</a> ·
-  <a href="https://www.instagram.com/capanexa3d/">@capanexa3d</a> ·
-  <a href="https://www.linkedin.com/in/nachommo">LinkedIn</a>
-</p>
+<p align="center"><img src="assets/terminal/seg-v7-00.svg?v=7" alt="Sesión única de terminal de Nacho Martínez: NACHOSIZLE, Senior Frontend and Product Engineer en Madrid" width="100%" align="top" hspace="0" vspace="0"><a href="https://capanexa.es"><img src="assets/terminal/seg-v7-01.svg?v=7" alt="Abrir https://capanexa.es" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://pokedb-astro.vercel.app/"><img src="assets/terminal/seg-v7-02.svg?v=7" alt="Abrir https://pokedb-astro.vercel.app/" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://loopuno.es"><img src="assets/terminal/seg-v7-03.svg?v=7" alt="Abrir https://loopuno.es" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://github.com/NachoSizle/Japan-2025-Trip"><img src="assets/terminal/seg-v7-04.svg?v=7" alt="Abrir https://github.com/NachoSizle/Japan-2025-Trip" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://github.com/NachoSizle/portfolio"><img src="assets/terminal/seg-v7-05.svg?v=7" alt="Abrir https://github.com/NachoSizle/portfolio" width="100%" align="top" hspace="0" vspace="0"></a><img src="assets/terminal/seg-v7-06.svg?v=7" alt="Sesión única de terminal de Nacho Martínez: NACHOSIZLE, Senior Frontend and Product Engineer en Madrid" width="100%" align="top" hspace="0" vspace="0"><a href="https://capanexa.es"><img src="assets/terminal/seg-v7-07.svg?v=7" alt="Abrir https://capanexa.es" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://loopuno.es"><img src="assets/terminal/seg-v7-08.svg?v=7" alt="Abrir https://loopuno.es" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://www.instagram.com/nachosizle/"><img src="assets/terminal/seg-v7-09.svg?v=7" alt="Abrir https://www.instagram.com/nachosizle/" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://www.instagram.com/capanexa3d/"><img src="assets/terminal/seg-v7-10.svg?v=7" alt="Abrir https://www.instagram.com/capanexa3d/" width="100%" align="top" hspace="0" vspace="0"></a><a href="https://www.linkedin.com/in/nachommo"><img src="assets/terminal/seg-v7-11.svg?v=7" alt="Abrir https://www.linkedin.com/in/nachommo" width="100%" align="top" hspace="0" vspace="0"></a><img src="assets/terminal/seg-v7-12.svg?v=7" alt="Sesión única de terminal de Nacho Martínez: NACHOSIZLE, Senior Frontend and Product Engineer en Madrid" width="100%" align="top" hspace="0" vspace="0"></p>

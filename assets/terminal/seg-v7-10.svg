@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 4523 1200 36" role="img" aria-label="Sesión única de terminal de Nacho Martínez, Senior Frontend and Product Engineer en Madrid">
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00ff88" opacity="0.04"/></pattern>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#00ff88"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#d7ffe2}
+.g{fill:#00ff88;font-weight:700}.t{fill:#5eead4}.d{fill:#7d9484}.a{fill:#ffb454}.w{fill:#fff;font-weight:700}
+.r{fill:#ff7b72}.b{fill:#79c0ff}.p{fill:#d2a8ff}.y{fill:#e3b341}
+.cur{animation:blink .85s step-end infinite}@keyframes blink{50%{opacity:0}}
+.fade{opacity:0;animation:fade .35s ease forwards}@keyframes fade{to{opacity:1}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+.u{text-decoration:underline;text-underline-offset:3px}
+.hov{opacity:0;transition:opacity .18s ease}svg:hover .hov{opacity:.055}
+.open{opacity:0;transition:opacity .18s ease}svg:hover .open{opacity:1}
+</style></defs>
+<rect width="1200" height="4795" rx="16" fill="#0a0f0d" stroke="#1f3d2a" stroke-width="2"/>
+
+<rect y="46" width="1200" height="4749" fill="url(#scan)"/>
+<text x="46" y="4547" font-size="18" class="fade" style="animation-delay:10.40s" textLength="259.2" lengthAdjust="spacingAndGlyphs"><tspan class="g">instagram </tspan><tspan class="b u">@capanexa3d</tspan><tspan class="a">  ↗</tspan></text>
+<rect x="1182" y="58" width="6" height="4719" rx="3" fill="#16241b"/><rect x="1182" y="58" width="6" height="767" rx="3" fill="#1f6f4a"><animate attributeName="y" from="58" to="4010" begin="0.08s" dur="11.30s" fill="freeze"/></rect>
+<rect class="hov" x="6" y="4526" width="1188" height="30" rx="10" fill="#00ff88"/><text class="open" x="1160" y="4549" font-size="15" text-anchor="end" fill="#ffb454" font-weight="700">open ↗</text>
+</svg>
