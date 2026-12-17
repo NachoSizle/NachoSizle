@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal/boot-v2.svg?v=2" alt="Terminal de Nacho Martínez: whoami — Senior Frontend and Product Engineer, Madrid" width="100%">
+  <img src="assets/terminal/boot-v3.svg?v=3" alt="Terminal de Nacho Martínez: whoami — Senior Frontend and Product Engineer, Madrid" width="100%">
 </p>
 
 ```console
