@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 5033 1200 200" role="img" aria-label="Sesión única de terminal de Nacho Martínez, Senior Frontend and Product Engineer en Madrid">
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00ff88" opacity="0.04"/></pattern>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#00ff88"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#d7ffe2}
+.g{fill:#00ff88;font-weight:700}.t{fill:#5eead4}.d{fill:#7d9484}.a{fill:#ffb454}.w{fill:#fff;font-weight:700}
+.r{fill:#ff7b72}.b{fill:#79c0ff}.p{fill:#d2a8ff}.y{fill:#e3b341}
+.cur{animation:blink .85s step-end infinite}@keyframes blink{50%{opacity:0}}
+.fade{opacity:0;animation:fade .35s ease forwards}@keyframes fade{to{opacity:1}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+.u{text-decoration:underline;text-underline-offset:3px}
+.hov{opacity:0;transition:opacity .18s ease}svg:hover .hov{opacity:.09}
+.open{opacity:0;transition:opacity .18s ease}svg:hover .open{opacity:1}
+</style></defs>
+<rect width="1200" height="5233" rx="16" fill="#0a0f0d" stroke="#1f3d2a" stroke-width="2"/>
+
+<rect y="46" width="1200" height="5187" fill="url(#scan)"/>
+<text x="46" y="5057" font-size="18" class="fade" style="animation-delay:11.65s" textLength="550.8" lengthAdjust="spacingAndGlyphs"><tspan class="a">tip: </tspan><tspan class="">contacto clicable dentro de la propia sesión ↗</tspan></text><clipPath id="c804026"><rect x="44" y="5079" height="30" width="0"><animate attributeName="width" from="0" to="270" begin="11.69s" dur="0.19s" fill="freeze"/></rect></clipPath><g clip-path="url(#c804026)"><text x="46" y="5099" font-size="20" class="" style="animation-delay:11.69s" textLength="264.0" lengthAdjust="spacingAndGlyphs"><tspan class="g">nacho@madrid</tspan><tspan class="d">:~$ </tspan><tspan class="t">exit 0</tspan></text></g><text x="46" y="5137" font-size="17" class="fade" style="animation-delay:11.99s" textLength="387.6" lengthAdjust="spacingAndGlyphs"><tspan class="d">logout · sesión guardada en ~/producto</tspan></text><text x="46" y="5181" font-size="20" class="fade" style="animation-delay:12.04s" textLength="192.0" lengthAdjust="spacingAndGlyphs"><tspan class="g">nacho@madrid</tspan><tspan class="d">:~$ </tspan></text><rect class="cur fade" style="animation-delay:12.04s" x="238" y="5165" width="12" height="21" fill="#00ff88"/>
+<rect x="1182" y="58" width="6" height="5157" rx="3" fill="#16241b"/><rect x="1182" y="58" width="6" height="837" rx="3" fill="#1f6f4a"><animate attributeName="y" from="58" to="4378" begin="0.08s" dur="12.47s" fill="freeze"/></rect>
+<rect x="0" y="5033" width="1200" height="70" fill="#00ff88" opacity="0.025"><animate attributeName="y" from="4963" to="5233" dur="2.94s" repeatCount="indefinite"/></rect>
+
+</svg>

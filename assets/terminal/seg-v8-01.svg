@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 2259 1200 72" role="img" aria-label="Sesión única de terminal de Nacho Martínez, Senior Frontend and Product Engineer en Madrid">
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00ff88" opacity="0.04"/></pattern>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#00ff88"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#d7ffe2}
+.g{fill:#00ff88;font-weight:700}.t{fill:#5eead4}.d{fill:#7d9484}.a{fill:#ffb454}.w{fill:#fff;font-weight:700}
+.r{fill:#ff7b72}.b{fill:#79c0ff}.p{fill:#d2a8ff}.y{fill:#e3b341}
+.cur{animation:blink .85s step-end infinite}@keyframes blink{50%{opacity:0}}
+.fade{opacity:0;animation:fade .35s ease forwards}@keyframes fade{to{opacity:1}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+.u{text-decoration:underline;text-underline-offset:3px}
+.hov{opacity:0;transition:opacity .18s ease}svg:hover .hov{opacity:.09}
+.open{opacity:0;transition:opacity .18s ease}svg:hover .open{opacity:1}
+</style></defs>
+<rect width="1200" height="5233" rx="16" fill="#0a0f0d" stroke="#1f3d2a" stroke-width="2"/>
+
+<rect y="46" width="1200" height="5187" fill="url(#scan)"/>
+<rect x="46" y="2265" width="8" height="52" rx="4" fill="#00ff88" class="fade" style="animation-delay:5.48s"/><text x="70" y="2283" font-size="18" class="fade" style="animation-delay:5.48s" textLength="561.6" lengthAdjust="spacingAndGlyphs"><tspan class="w">CapaNexa          </tspan><tspan class="">impresión 3D por encargo en Madrid</tspan></text><text x="70" y="2311" font-size="16" class="fade" style="animation-delay:5.50s" textLength="768.0" lengthAdjust="spacingAndGlyphs"><tspan class="d">stack: </tspan><tspan class="t">Astro · Cloudflare · agentes IA</tspan><tspan class="d">  ·  </tspan><tspan class="g">[live] </tspan><tspan class="b u">capanexa.es</tspan><tspan class="a">  ↗ clic para abrir</tspan></text>
+<rect x="1182" y="58" width="6" height="5157" rx="3" fill="#16241b"/><rect x="1182" y="58" width="6" height="837" rx="3" fill="#1f6f4a"><animate attributeName="y" from="58" to="4378" begin="0.08s" dur="12.47s" fill="freeze"/></rect>
+<rect x="0" y="2259" width="1200" height="70" fill="#00ff88" opacity="0.025"><animate attributeName="y" from="2189" to="2331" dur="2.94s" repeatCount="indefinite"/></rect>
+<rect class="hov" x="6" y="2262" width="1188" height="66" rx="10" fill="#00ff88"/><text class="open" x="1160" y="2285" font-size="15" text-anchor="end" fill="#ffb454" font-weight="700">open ↗</text>
+</svg>
